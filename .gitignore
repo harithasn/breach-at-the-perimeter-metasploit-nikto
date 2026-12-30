@@ -1,0 +1,7 @@
+# Scan outputs & temporary files
+scan_using_nikto.txt
+web_server_scan.txt
+mutate_file.txt
+*.log
+*.xml
+*.html
