@@ -1,6 +1,6 @@
 # Breach at the Perimeter: Firewall and Proxy Evasion Using Metasploit and Nikto
 
-Course-end cybersecurity project by **Haritha S Nair** (`harithasarachandran@gmail.com`), simulating web server fingerprinting, HTTP method enumeration, directory scanning, User-Agent spoofing, and evasion mode testing against `honeypot.cloudbaba.in` (`203.163.247.52`) using **Kali Linux**, **Metasploit Framework (`v6.4.135-dev`)**, and **Nikto (`v2.6.0`)**, with AI-assisted result analysis.
+Course-end cybersecurity project by **Haritha S Nair** (`nairharithagit@gmail.com`), simulating web server fingerprinting, HTTP method enumeration, directory scanning, User-Agent spoofing, and evasion mode testing against `honeypot.cloudbaba.in` (`203.163.247.52`) using **Kali Linux**, **Metasploit Framework (`v6.4.135-dev`)**, and **Nikto (`v2.6.0`)**, with AI-assisted result analysis.
 
 > **Authorized Lab Scope:** For educational and defensive security testing in authorized environments only.
 
